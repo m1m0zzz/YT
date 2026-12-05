@@ -12,7 +12,7 @@
   "devDependencies": {
     "@types/audioworklet": "0.0.103",
     "typescript": "5.9.3",
-    "vite": "6.4.6"
+    "vite": "8.4.1"
   },
   "dependencies": {
     "juce-framework-frontend-mirror": "^8.0.8-rc.1"
